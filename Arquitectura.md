@@ -74,7 +74,7 @@ stateDiagram-v2
     ERROR --> MENU: ESC
 ```
 
-En el invitado, los estados `JUGANDO`, `PAUSA` y `FINALIZADO` no los decide el teclado sino el campo de estado de cada mensaje `ESTADO` del anfitrión (ver [[Red UDP](https://claude.ai/chat/Red-UDP)](Red-UDP)). Por eso el invitado no tiene transiciones por `ESC` en esos tres estados.
+En el invitado, los estados `JUGANDO`, `PAUSA` y `FINALIZADO` no los decide el teclado sino el campo de estado de cada mensaje `ESTADO` del anfitrión. Por eso el invitado no tiene transiciones por `ESC` en esos tres estados.
 
 ## Ciclo de cada cuadro
 
