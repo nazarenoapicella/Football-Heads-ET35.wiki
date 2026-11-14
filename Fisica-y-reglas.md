@@ -51,7 +51,7 @@ Posiciones iniciales: Jugador 1 en `x = 640`, Jugador 2 en `x = 110`, pelota en 
 | Tamaño y hitbox | 25 x 25, círculo de radio 12,5 |
 | Gravedad | -750 |
 | Rebote contra el piso y las paredes laterales | 62 % de la velocidad |
-| Fricción con el piso | La velocidad horizontal se multiplica por 0,95 **en cada cuadro** en que la pelota está en el suelo (ver [[Limitaciones conocidas](https://claude.ai/chat/Limitaciones-conocidas)](Limitaciones-conocidas)) |
+| Fricción con el piso | La velocidad horizontal se multiplica por 0,95 **en cada cuadro** en que la pelota está en el suelo |
 | Efecto del viento en el aire | 85 % del efecto en el suelo |
 | Límites horizontales | de 0 a 775 |
 
