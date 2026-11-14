@@ -21,7 +21,7 @@ C | Invitado | Pide la IP del anfitrión en un cuadro de diálogo y se conecta. 
 <li>Durante el partido, el invitado solo puede mover a su jugador. El anfitrión controla la pausa, el reinicio y el final del partido; el invitado ve "Esperando al anfitrion" en la pantalla de resultado.</li>
 <li>Si la conexión se pierde o hay un error, aparece "NO SE PUDO CONTINUAR" con el motivo, y <code>ESC</code> vuelve al menú.</li>
 </ol>
-<p>Para el detalle técnico, ver <a href="https://claude.ai/chat/Red-UDP">Red UDP</a>; para lo que el modo en red no hace, ver <a href="https://claude.ai/chat/Limitaciones-conocidas">Limitaciones conocidas</a>.</p></body></html><!--EndFragment-->
+</body></html><!--EndFragment-->
 </body>
 </html># Guía de juego
 
@@ -82,5 +82,3 @@ Mientras el juego está en pausa el reloj y la física se detienen. Al invitado 
 4. La pantalla "CONECTANDO A LA PARTIDA" reintenta durante 15 segundos como máximo. Al conectarse, el partido empieza solo.
 5. Durante el partido, el invitado solo puede mover a su jugador. El anfitrión controla la pausa, el reinicio y el final del partido; el invitado ve "Esperando al anfitrion" en la pantalla de resultado.
 6. Si la conexión se pierde o hay un error, aparece "NO SE PUDO CONTINUAR" con el motivo, y `ESC` vuelve al menú.
-
-Para el detalle técnico, ver [[Red UDP](https://claude.ai/chat/Red-UDP)](Red-UDP); para lo que el modo en red no hace, ver [[Limitaciones conocidas](https://claude.ai/chat/Limitaciones-conocidas)](Limitaciones-conocidas).
