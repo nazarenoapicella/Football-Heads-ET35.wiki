@@ -12,7 +12,7 @@ lwjgl3 | Lanzador de escritorio (Lwjgl3Launcher, StartupHelper), empaquetado y r
 
 <p>Los sprites se dibujan a un tamaño mucho menor que el de la imagen (jugador de 50 x 60, botín de 20 x 20, pelota de 25 x 25). <code>assets/assets.txt</code> lo genera la tarea Gradle <code>generateAssetList</code> y está excluido del control de versiones.</p></body></html><!--EndFragment-->
 </body>
-</html># Arquitectura
+</html>
 
 ## Módulos
 
@@ -90,7 +90,7 @@ En `JUGANDO`, un paso de `Partido.actualizar(delta)` hace, en este orden:
 6. Resuelve los travesaños de ambos arcos.
 7. Comprueba si hubo gol.
 
-El paso usa el `delta` real de cada cuadro: no hay un paso de simulación fijo (ver [[Limitaciones conocidas](https://claude.ai/chat/Limitaciones-conocidas)](Limitaciones-conocidas)).
+El paso usa el `delta` real de cada cuadro: no hay un paso de simulación fijo.
 
 **Modo anfitrión:** además, cada cuadro aplica la última entrada recibida del invitado al `Jugador` 2 y, cada 1/30 s, envía un `ESTADO`. El envío continúa durante la pausa y la pantalla de resultado.
 **Modo invitado:** no ejecuta `Partido.actualizar`; en cada cuadro envía sus controles y aplica el último `ESTADO` recibido con `Partido.aplicarEstadoRemoto`.
