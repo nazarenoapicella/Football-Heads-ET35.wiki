@@ -12,7 +12,6 @@ Arquitectura | Módulos, clases, máquina de estados y ciclo de cada cuadro.
 Física y reglas | Valores y comportamiento de jugadores, pelota, viento, arcos y goles.
 Red UDP | Cómo se conectan las computadoras y qué mensajes intercambian.
 Compilar y ejecutar | Requisitos, tareas de Gradle y empaquetado.
-Limitaciones conocidas | Qué no hace el juego o hace con restricciones.
 
 
 <h2>Integrantes</h2>
@@ -22,18 +21,16 @@ Limitaciones conocidas | Qué no hace el juego o hace con restricciones.
 
 Videojuego de fútbol arcade 2D inspirado en el género **Football Heads**, desarrollado en Java con **LibGDX** por estudiantes de la ET35. Dos jugadores se enfrentan en partidos de 1 minuto, en una misma computadora o en red local (LAN) entre dos computadoras.
 
-Esta wiki describe el juego **tal como está implementado hoy**. El historial de cambios está en el [[CHANGELOG](https://github.com/nazarenoapicella/Football-Heads-ET35/blob/main/CHANGELOG.md)](https://github.com/nazarenoapicella/Football-Heads-ET35/blob/main/CHANGELOG.md) del repositorio.
-
 ## Contenido
 
 | Página | Qué encontrás |
 |---|---|
-| [[Guía de juego](https://claude.ai/chat/Guia-de-juego)](Guia-de-juego) | Modos, controles, menús y flujo de una partida. |
-| [[Arquitectura](https://claude.ai/chat/Arquitectura)](Arquitectura) | Módulos, clases, máquina de estados y ciclo de cada cuadro. |
-| [[Física y reglas](https://claude.ai/chat/Fisica-y-reglas)](Fisica-y-reglas) | Valores y comportamiento de jugadores, pelota, viento, arcos y goles. |
-| [[Red UDP](https://claude.ai/chat/Red-UDP)](Red-UDP) | Cómo se conectan las computadoras y qué mensajes intercambian. |
-| [[Compilar y ejecutar](https://claude.ai/chat/Compilar-y-ejecutar)](Compilar-y-ejecutar) | Requisitos, tareas de Gradle y empaquetado. |
-| [[Limitaciones conocidas](https://claude.ai/chat/Limitaciones-conocidas)](Limitaciones-conocidas) | Qué no hace el juego o hace con restricciones. |
+| Guia-de-juego          | Modos, controles, menús y flujo de una partida.                       |
+| Arquitectura           | Módulos, clases, máquina de estados y ciclo de cada cuadro.           |
+| Fisica-y-reglas        | Valores y comportamiento de jugadores, pelota, viento, arcos y goles. |
+| Red-UDP                | Cómo se conectan las computadoras y qué mensajes intercambian.        |
+| Compilar y ejecutar    | Requisitos, tareas de Gradle y empaquetado.                           |
+| Limitaciones conocidas | Qué no hace el juego o hace con restricciones.                        |
 
 ## Datos rápidos
 
